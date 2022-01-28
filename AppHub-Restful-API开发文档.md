@@ -5,7 +5,7 @@
 
 # 设备管理
 ## 修改设备名称
-###修改设备所在的设备组<br>
+### 修改设备所在的设备组<br>
 `PUT`<br>
 `/api/devicemgr/bygroupname`<br>
 **Header**<br>
